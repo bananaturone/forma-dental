@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f2e9">
+  <title>Practice Daybook · Forma Dental</title>
+  <link rel="stylesheet" href="business.css">
+  <script src="business.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to schedule</a>
+  <aside class="rail" aria-label="Practice navigation">
+    <a class="logo" href="business.html" aria-label="Forma Dental Daybook">f<span>.</span></a>
+    <span class="rail-label">PRACTICE</span>
+    <nav><a class="selected" href="#today" aria-current="page"><b>▦</b><span>Today</span></a><a href="#schedule"><b>◷</b><span>Schedule</span></a><a href="#people"><b>♙</b><span>People</span></a><a href="#tasks"><b>☷</b><span>Tasks</span></a><a href="#pulse"><b>⌁</b><span>Reports</span></a></nav>
+    <div class="rail-bottom"><span class="avatar">F</span><span>Forma demo</span></div>
+  </aside>
+  <main id="main">
+    <header class="topbar"><div><span class="crumb">FORMA / PRACTICE</span><span class="demo">SAMPLE DATA</span></div><button class="primary" id="new-visit">＋ <span>New visit</span></button></header>
+    <section class="welcome" id="today"><div><p class="eyebrow">TUESDAY · MAY 14, 2025</p><h1>Good morning,<br><em>team.</em></h1><p class="summary"><strong>12 visits</strong><span>·</span><strong>3 follow-ups</strong><span>·</span><strong>2 rooms</strong></p></div><div class="day-nav"><button aria-label="Previous day" id="prev-day">←</button><span>Today</span><button aria-label="Next day" id="next-day">→</button></div></section>
+    <section class="workspace" id="schedule" aria-label="Today's schedule and details">
+      <div class="schedule-panel"><div class="panel-head"><div><p class="eyebrow">YOUR DAY, AT A GLANCE</p><h2>Today's flow</h2></div><span class="live"><i></i> In progress</span></div><div class="schedule" id="schedule-list" aria-live="polite"></div></div>
+      <aside class="side-panels"><section class="attention" id="tasks"><div class="panel-head"><div><p class="eyebrow">A SMALL NUDGE</p><h2>Needs attention</h2></div><span class="count">03</span></div><ul><li><span class="task-dot"></span><span><b>Confirm tomorrow's visits</b><small>2 people · Before 4:00 pm</small></span><button aria-label="Mark confirmation task complete">○</button></li><li><span class="task-dot"></span><span><b>Prepare Room 2</b><small>Next visit · 10:30 am</small></span><button aria-label="Mark room preparation complete">○</button></li><li><span class="task-dot"></span><span><b>Review follow-up list</b><small>3 check-ins · This afternoon</small></span><button aria-label="Mark follow-up task complete">○</button></li></ul><a href="#tasks" class="subtle-link">See all tasks <span>↗</span></a></section><section class="pulse" id="pulse"><p class="eyebrow">THE PRACTICE PULSE</p><h2>A steady kind<br>of busy.</h2><div class="pulse-stats"><div><strong>12</strong><span>visits today</span></div><div><strong>3</strong><span>follow-ups</span></div></div><p class="pulse-note">All figures are illustrative sample data.</p></section></aside>
+    </section>
+    <footer>Forma Dental is fictional · No real patient or appointment data <span>DAYBOOK / 01</span></footer>
+  </main>
+  <dialog id="visit-dialog"><form method="dialog" id="visit-form"><button class="close" value="cancel" aria-label="Close">×</button><p class="eyebrow">SAMPLE DAYBOOK</p><h2>Add a visit</h2><p class="disclosure">Demo only. This stays in this browser and is not sent to anyone. Please use fictional names only.</p><label for="patient">Name</label><input id="patient" name="patient" required maxlength="60" autocomplete="off"><label for="kind">Visit type</label><select id="kind"><option>Everyday care</option><option>Smile consultation</option><option>Restorative care</option></select><label for="time">Time</label><select id="time"><option>1:00 pm</option><option>1:30 pm</option><option>2:00 pm</option><option>2:30 pm</option><option>3:00 pm</option></select><button class="primary save" value="save">Add sample visit</button></form></dialog>
+</body>
+</html>

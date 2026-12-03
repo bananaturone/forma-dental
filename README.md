@@ -11,3 +11,5 @@ Verification: `node check.cjs`. The check currently reuses Playwright from the s
 Resume context and design decisions: docs/design-studio/status.md.
 
 No real appointments, contact details, patient records, payments or service integrations. Business dashboard is deferred.
+
+Business daybook sample: visit http://127.0.0.1:4408/business. New visits are saved in this browser's localStorage only; use fictional data.

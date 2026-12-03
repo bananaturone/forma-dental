@@ -1,7 +1,7 @@
 const http = require('node:http');
 const fs = require('node:fs');
 const path = require('node:path');
-const files = { '/': 'index.html', '/index.html': 'index.html', '/style.css': 'style.css', '/app.js': 'app.js', '/assets/studio.png': 'assets/studio.png' };
+const files = { '/': 'index.html', '/index.html': 'index.html', '/style.css': 'style.css', '/app.js': 'app.js', '/assets/studio.png': 'assets/studio.png', '/business': 'business.html', '/business.html': 'business.html', '/business.css': 'business.css', '/business.js': 'business.js' };
 const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.png': 'image/png' };
 http.createServer((req, res) => {
   const file = files[req.url.split('?')[0]];
