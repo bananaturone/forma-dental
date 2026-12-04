@@ -1,9 +1,15 @@
 # Motion contract
 
-Service disclosure: anchored heading/index, inner detail moves 8px and fades over 220–280ms. Repeated toggles interrupt immediately. Native layout reflow acceptable.
+Motion is calm, responsive, and spatially clear. Current CSS tokens and reduced-motion overrides live in `style.css`.
 
-Promotion: linear horizontal track about 35–45px/s; fixed pause/resume button, pause on hover/focus, explicit pause retained. Duplicate text aria-hidden. Reduced motion uses static wrapped text and never hides offer details.
+| Experience | Behavior | Timing / interruption | Reduced motion |
+|---|---|---|---|
+| Hero opening | Photo mask settles with stacked headline and nav; CTA is immediately available | 650-800ms image, 420-600ms type; no blocking intro | Static composition |
+| Treatment preview | Crossfade and restrained scale as hover/focus changes the image and supporting text | 220-300ms; latest pointer/focus selection wins | Instant replacement |
+| Journey | Active step updates a compact progress indicator with content | 180-260ms; native scrolling stays in control | Instant state update |
+| Booking | Directional step content transition while selections remain in memory | 180-260ms; controls immediate, repeated navigation interrupts | Instant step swap |
+| Gallery | Accessible image expansion with close and keyboard escape | 200-300ms | Instant overlay |
+| Controls | Tactile press, clear selected/focus states | 80-150ms | Instant state |
+| FAQ | Height/content reveal | 220-300ms; can reverse during transition | Native instant disclosure |
 
-Booking: native modal, 12px upward entrance over 180–240ms, immediate controls, Escape close, restore opener focus. Reduced motion instant.
-
-Buttons: subtle 90ms press feedback. Anchors: native scrolling with header offset, immediate under reduced motion. No scroll hijacking or hidden content awaiting animation.
+Use opacity and transform for movement where appropriate. Do not delay booking, hijack scroll, run continuous decorative motion, or hide required information. Preserve keyboard support and visible focus. Respect reduced motion at both CSS and JS-triggered effects.

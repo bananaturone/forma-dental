@@ -1,7 +1,7 @@
-# Forma Dental sample
+# Arollado Dental concept brief
 
-Fictional dental practice. Build marketing landing page first; business management companion is a later phase. Success: visitor understands care, feels comfortable with a first visit, and previews an appointment request.
+A fictional, patient-facing dental clinic website for a sales portfolio presentation. Core job: help a prospective patient understand the practice, feel comfortable, and request an appointment. Primary action is a five-step sample booking flow; secondary actions are treatment discovery, clinic/team information, FAQs and contact.
 
-Use strong composition, photography, typography and purposeful motion. Responsive desktop/mobile, keyboard accessibility and reduced motion required. Booking is a disclosed demo with no submission. Do not invent reviews or clinician credentials.
+**Creative direction:** "A softer kind of precision" - a warm, architectural studio with clear clinical information, restrained editorial typography, welcoming generated clinic photography, and calm purposeful motion. See `direction.md`, `motion.md`, and `../..//design-system/arollado-dental/MASTER.md`.
 
-Project design system: ../../design-system/forma-dental/MASTER.md (generated catalog baseline; selected direction may override page styling).
+**Constraints:** Fictional practice and profiles; no fabricated credentials, reviews, clinical outcomes, business claims, or real booking. Sample visitor details exist in page memory only; no network, cookies, or browser storage. No indexing by default. No dashboard in this deliverable. Preserve the existing separate daybook companion.

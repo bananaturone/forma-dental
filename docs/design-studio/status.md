@@ -1,9 +1,24 @@
 # Status
 
-Marketing landing page implemented with approved direction A, moving fictional promotion, pause/resume, reduced motion, expandable services, FAQ and demo booking. Local generated image at assets/studio.png. Launch using Open Forma Dental.cmd or node server.cjs (port 4408).
+Project: **Arollado Dental**, a fictional patient-facing dental studio concept. The pre-existing `/business` daybook companion and its local work are preserved separately.
 
-Verification: node check.cjs passed at 1440x900 and 375x812: banner controls, booking preview/edit, Escape and focus return, disclosures, overflow, reduced motion and no JavaScript errors. Main agent inspected both final viewport screenshots with image loaded. Independent final reviewers stopped at workspace spend cap; no independent final signoff claimed.
+## Delivered
 
-Local main tracks the user-authorized public repository https://github.com/bananaturone/forma-dental (publication checkpoint recorded in 49ee058). Marketing sample complete and verified. User chose daybook. Business companion implemented at /business with illustrative schedule, tasks, sample add-visit flow and local browser persistence. Not yet verified in-browser. Next: verify desktop/mobile, keyboard, localStorage recovery and add business app screenshot; then commit/push checkpoint.
+- Product hierarchy, three distinct creative directions, selected direction, reference record, brand tokens and motion contract.
+- Responsive home, treatments overview and six treatment pages, About, Team, Experience, five-step booking, FAQ, Contact, Privacy, and custom 404.
+- Locally served generated WebP concept photography with responsive variants, semantic content, clean paths and noindex defaults.
+- Interactive treatment discovery, patient journey, image gallery, accordions, responsive navigation and appointment request demonstration.
+- Booking offers sample Asia/Manila availability. Details remain in page memory only; no network submission, storage, appointment reservation, email, or SMS occurs.
+- Design records, customization/deployment instructions, capture screenshots and a representative motion recording under `test-results/`.
 
-Business dashboard remains future scope.
+## Final verification
+
+- `node --check app.js`, `node --check server.cjs`, and `node --check check.cjs` pass.
+- `node check.cjs` passes: 16 routes (including custom 404), six viewport widths (320, 390, 768, 1024, 1440, 1920), visible text contrast audit at four breakpoints, treatment/gallery/FAQ/journey interactions, calendar availability/navigation, booking validation/review/edit/confirmation, no POST or browser storage, reduced motion, focus order, image loading and no runtime errors.
+- Independent final calendar recheck: date controls are 44×44 at 320px and 46×44 at 390px with no horizontal overflow. Reviewer completed the sample booking through demo confirmation and confirmed no local/session storage writes.
+- The visual critic recommended the rendered direction at 87/100. A direct computed-style probe confirmed the hero headline uses `cubic-bezier(0.22, 0.68, 0, 1)`; the reviewer’s repeated “linear” description was not reproduced.
+- Current preview server listens on `127.0.0.1:4411`.
+
+## Limits
+
+No Lighthouse or axe result is claimed; those tools were unavailable. Chrome DevTools MCP could not connect because its profile was already running. The site's targeted text contrast check and browser review do not establish full WCAG compliance. This is a fictional, noindex portfolio concept, not ready to represent a real practice until identity, contact and policy details, photography, team, availability and booking integration are replaced and verified. No production deployment has been performed.

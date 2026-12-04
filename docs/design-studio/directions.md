@@ -1,40 +1,9 @@
-# Forma Dental — candidate compositions
+# Creative exploration
 
-## A: The quiet studio (recommended)
+Three structurally distinct concepts were explored before implementation:
 
-Bone, deep forest and muted apricot. Large serif headline, plain sans-serif supporting text. Architectural photography.
+1. **Architectural healthcare:** precise grid, larger material/clinic imagery, restrained typography and quieter transitions. Strong spatial credibility; risked a cold clinical opening and hid personal reassurance.
+2. **Human-centered editorial:** expressive headline, human portrait-led composition, variable column rhythm and conversational sequencing. Strong patient empathy; risked over-indexing on editorial styling.
+3. **A softer kind of precision (selected):** asymmetric studio hero, direct stacked headline and immediate book action; treatment discovery uses linked editorial rows and live imagery; a stepwise patient journey and human team content bridge warmth and clinical clarity. Forest and clay details punctuate warm ivory. It has a more recognizable silhouette and stronger task clarity than the other candidates.
 
-```text
-FORMA DENTAL      Care  Studio  First visit       [Book a visit]
--------------------------------------------------------------
-A little care.           |                           |
-A lot more               |   Sunlit studio photo     |
-confidence.              |                           |
-Dentistry at your pace.  |                           |
-[Plan your visit]        |___________________________|
--------------------------------------------------------------
-Care for your life.      01 Everyday / 02 Smile / 03 Restoration
-```
-
-Full-width service rows expand with their number anchored. First-visit narrative, studio introduction, FAQ, substantial booking section. Accessible booking dialog and reduced motion alternatives.
-
-## B: The smile index
-
-Pale yellow, ink and electric blue actions. Oversized sans-serif typography with portrait contact sheet.
-
-```text
-FORMA / DENTAL                Care  People  Visit    [Book]
----------------------------------------------------------
-GOOD DAYS.                   Care for every version of you.
-GREAT SMILES.                [Let's meet]
----------------------------------------------------------
-Portrait       Portrait      Studio detail      Portrait
----------------------------------------------------------
-WHAT BRINGS YOU IN?   Routine / Smile change / Discomfort
----------------------------------------------------------
-01 Your story        02 A clear plan        03 Your pace
-```
-
-Service selection changes a visit recommendation in place. Explicit next/previous studio tour; no autoplay. Both directions use fictional sample branding, no fabricated credentials or testimonials.
-
-Awaiting user selection before full implementation. Catalog MASTER.md is a baseline, not approved art direction; reconcile its generic styling through a page override once selected.
+Prototypes were compared in the actual browser. The selected opening supports the patient's next action without turning the brand into a standard centered hero or repeated service cards. Review evidence appears in `review.md`.

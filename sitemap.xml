@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace the reserved .example domain with a verified production domain before launch. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://arollado.example/</loc></url>
+  <url><loc>https://arollado.example/treatments</loc></url>
+  <url><loc>https://arollado.example/treatments/general-dentistry</loc></url>
+  <url><loc>https://arollado.example/treatments/preventive-care</loc></url>
+  <url><loc>https://arollado.example/treatments/cosmetic-dentistry</loc></url>
+  <url><loc>https://arollado.example/treatments/orthodontics</loc></url>
+  <url><loc>https://arollado.example/treatments/restorative-dentistry</loc></url>
+  <url><loc>https://arollado.example/treatments/teeth-whitening</loc></url>
+  <url><loc>https://arollado.example/about</loc></url>
+  <url><loc>https://arollado.example/team</loc></url>
+  <url><loc>https://arollado.example/experience</loc></url>
+  <url><loc>https://arollado.example/book</loc></url>
+  <url><loc>https://arollado.example/faq</loc></url>
+  <url><loc>https://arollado.example/contact</loc></url>
+  <url><loc>https://arollado.example/privacy</loc></url>
+</urlset>

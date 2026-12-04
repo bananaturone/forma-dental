@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://arollado.example/sitemap.xml
